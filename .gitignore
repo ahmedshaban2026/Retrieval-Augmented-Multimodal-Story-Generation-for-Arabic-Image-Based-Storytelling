@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv311/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large data folders
+data/
+checkpoints/
+artifacts/
+model/
+
+# Large generated files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.index
+*.faiss
+*.keras
+*.h5
+
+# Optional generated outputs
+eval_20_results.csv
+eval_20_results.jsonl
+rag_demo_output.json
+elements.jsonl
+elements_with_emotion.jsonl
+dataset_clean_v2.jsonl
